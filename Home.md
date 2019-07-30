@@ -15,3 +15,9 @@ from PyQt4.QtCore import *
     def msg5(self):
         QMessageBox.about(self,"标题","关于消息正文")
 ```
+
+# 界面背后会显示一个白框
+
+```
+
+```
