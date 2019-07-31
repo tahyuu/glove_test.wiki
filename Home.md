@@ -16,8 +16,9 @@ from PyQt4.QtCore import *
         QMessageBox.about(self,"标题","关于消息正文")
 ```
 
-# 界面背后会显示一个白框
+#### 界面背后会显示一个白框
 
 ```
-
+1, in eric, need to Gerate Diag Code.
+2, change "class Test_W(QDialog, Ui_Test_W):" from QDialog to QWidget
 ```
